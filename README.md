@@ -3,6 +3,8 @@
 ![Wyświetlenia profilu](https://komarev.com/ghpvc/?username=AmatorCode&label=wy%C5%9Bwietlenia+profilu&color=0e75b6&style=for-the-badge)
 
 Tworzę darmowe aplikacje bez reklam – na Androida, iPhone'a, iPada, Chromebooka i przeglądarkę.
+Możesz mnie wesprzeć wpłacając dowolną kwotę na paypal. Link po lewej pod logiem :)
+
 
 ## Projekty
 
