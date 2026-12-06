@@ -16,7 +16,6 @@ Link niżej w zakładce WESPRZYJ :)
 |---|---|---|
 | [**KalkuGraf**](https://github.com/AmatorCode/KalkuGraf) | Graficzny kalkulator naukowy: wykresy 2D/3D, Python, ponad 4000 funkcji, 77 języków. [Uruchom](https://amatorcode.github.io/KalkuGraf/) | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/KalkuGraf?label=%E2%AD%90&style=flat-square) ![Pobrania](https://img.shields.io/github/downloads/AmatorCode/KalkuGraf/total?label=pobrania&style=flat-square) |
 | [**FlatClown**](https://github.com/AmatorCode/FlatClown-App) | Satyryczna mapa płaskiej Ziemi z prawdziwą fizyką. [Uruchom](https://amatorcode.github.io/FlatClown-App/) | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/FlatClown-App?label=%E2%AD%90&style=flat-square) ![Pobrania](https://img.shields.io/github/downloads/AmatorCode/FlatClown-App/total?label=pobrania&style=flat-square) |
-| [**SecTest**](https://github.com/AmatorCode/SecTest) | Audytor bezpieczeństwa (tylko do odczytu) dla Windows 11, Linuksa i Androida. | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/SecTest?label=%E2%AD%90&style=flat-square) |
 
 ## Wesprzyj
 
