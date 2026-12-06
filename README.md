@@ -4,7 +4,7 @@
 
 Tworzę darmowe aplikacje bez reklam – na Androida, iPhone'a, iPada, Chromebooka i przeglądarkę.
 Możesz mnie wesprzeć wpłacając dowolną kwotę na paypal. 
-Link po lewej pod logiem :)
+Link tu niżej w zakładce WESPRZYJ :)
 
 
 ## Projekty
