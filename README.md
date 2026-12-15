@@ -3,7 +3,7 @@
 [![Wyświetlenia profilu](https://komarev.com/ghpvc/?username=AmatorCode&label=wy%C5%9Bwietlenia+profilu&color=0e75b6&style=for-the-badge)](#)
 [![Polub profil](https://kounter.kerolloz.dev/badge/amatorcode-profile-likes?style=for-the-badge&color=e3405f&label=%F0%9F%91%8D%20polubienia&silent=true)](https://amatorcode.github.io/AmatorCode/like.html)
 
-<sub>👍 Podoba Ci się? Kliknij łapkę – polubienie zapisze się, a Ty zostaniesz na profilu.</sub>
+<sub>👍 Podoba Ci się? Kliknij łapkę.</sub>
 
 Tworzę darmowe aplikacje bez reklam – na Androida, iPhone'a, iPada, Chromebooka i przeglądarkę.
 Możesz mnie wesprzeć wpłacając dowolną kwotę na paypal. 
