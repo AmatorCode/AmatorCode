@@ -18,6 +18,15 @@ Link niżej w zakładce WESPRZYJ :)
 | [**FlatClown**](https://github.com/AmatorCode/FlatClown-App) | Satyryczna mapa płaskiej Ziemi z prawdziwą fizyką. [Uruchom](https://amatorcode.github.io/FlatClown-App/) | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/FlatClown-App?label=%E2%AD%90&style=flat-square) ![Pobrania](https://img.shields.io/github/downloads/AmatorCode/FlatClown-App/total?label=pobrania&style=flat-square) |
 | [**Audytor Bezpieczeństwa**](https://github.com/AmatorCode/AudytorBezpieczenstwa) | Narzędzia **tylko do odczytu** do audytu bezpieczeństwa: Windows 11 (~300 testów), Linux i Android, plus audyt sieci (router/IoT) i audyt własnej ekspozycji OSINT. Jeden plik do dwukliku, bez instalacji. | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/AudytorBezpieczenstwa?label=%E2%AD%90&style=flat-square) |
 
+## Historia gwiazdek
+
+<a href="https://star-history.com/#AmatorCode/KalkuGraf&amp;AmatorCode/FlatClown-App&amp;AmatorCode/AudytorBezpieczenstwa&amp;AmatorCode/MyGlobe&amp;Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=AmatorCode/KalkuGraf,AmatorCode/FlatClown-App,AmatorCode/AudytorBezpieczenstwa,AmatorCode/MyGlobe&amp;type=Date&amp;theme=dark">
+    <img alt="Wykres historii gwiazdek" src="https://api.star-history.com/svg?repos=AmatorCode/KalkuGraf,AmatorCode/FlatClown-App,AmatorCode/AudytorBezpieczenstwa,AmatorCode/MyGlobe&amp;type=Date" width="700">
+  </picture>
+</a>
+
 ## Wesprzyj
 
 Wszystkie projekty są darmowe i na licencji MIT. Jeśli któryś Ci pomógł, możesz dobrowolnie postawić kawę ☕:
