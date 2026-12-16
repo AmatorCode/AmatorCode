@@ -18,6 +18,17 @@ Link niżej w zakładce WESPRZYJ :)
 | [**FlatClown**](https://github.com/AmatorCode/FlatClown-App) | Satyryczna mapa płaskiej Ziemi z prawdziwą fizyką. [Uruchom](https://amatorcode.github.io/FlatClown-App/) | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/FlatClown-App?label=%E2%AD%90&style=flat-square) ![Pobrania](https://img.shields.io/github/downloads/AmatorCode/FlatClown-App/total?label=pobrania&style=flat-square) |
 | [**Audytor Bezpieczeństwa**](https://github.com/AmatorCode/AudytorBezpieczenstwa) | Narzędzia **tylko do odczytu** do audytu bezpieczeństwa: Windows 11 (~300 testów), Linux i Android, plus audyt sieci (router/IoT) i audyt własnej ekspozycji OSINT. Jeden plik do dwukliku, bez instalacji. | ![Gwiazdki](https://img.shields.io/github/stars/AmatorCode/AudytorBezpieczenstwa?label=%E2%AD%90&style=flat-square) |
 
+## Statystyki
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="statystyki/wykres-ciemny.svg">
+  <img alt="Wykres: odwiedziny profilu i otwarcia aplikacji" src="statystyki/wykres-jasny.svg" width="700">
+</picture>
+<!-- licznik odwiedzin dla wykresu (bez ciasteczek) -->
+<img src="https://kounter.kerolloz.dev/badge/amatorcode-profile-views" width="1" height="1" alt="">
+
+<sub>Wykres odświeża się automatycznie co około godzinę.</sub>
+
 ## Historia gwiazdek
 
 <a href="https://star-history.com/#AmatorCode/KalkuGraf&amp;AmatorCode/FlatClown-App&amp;AmatorCode/AudytorBezpieczenstwa&amp;AmatorCode/MyGlobe&amp;Date">
