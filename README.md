@@ -29,15 +29,6 @@ Link niżej w zakładce WESPRZYJ :)
 
 <sub>Wykres odświeża się automatycznie co około godzinę.</sub>
 
-## Historia gwiazdek
-
-<a href="https://star-history.com/#AmatorCode/KalkuGraf&amp;AmatorCode/FlatClown-App&amp;AmatorCode/AudytorBezpieczenstwa&amp;AmatorCode/MyGlobe&amp;Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=AmatorCode/KalkuGraf,AmatorCode/FlatClown-App,AmatorCode/AudytorBezpieczenstwa,AmatorCode/MyGlobe&amp;type=Date&amp;theme=dark">
-    <img alt="Wykres historii gwiazdek" src="https://api.star-history.com/svg?repos=AmatorCode/KalkuGraf,AmatorCode/FlatClown-App,AmatorCode/AudytorBezpieczenstwa,AmatorCode/MyGlobe&amp;type=Date" width="700">
-  </picture>
-</a>
-
 ## Wesprzyj
 
 Wszystkie projekty są darmowe i na licencji MIT. Jeśli któryś Ci pomógł, możesz dobrowolnie postawić kawę ☕:
