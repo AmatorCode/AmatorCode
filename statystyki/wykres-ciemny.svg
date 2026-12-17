@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-<title>Odwiedziny profilu: 101, otwarcia aplikacji: 50</title>
+<title>Odwiedziny profilu: 121, otwarcia aplikacji: 51</title>
 <rect width="760" height="380" rx="8" fill="#191919"/>
 <text x="20" y="32" font-size="17" font-weight="600" fill="#efefef">Odwiedziny i otwarcia aplikacji</text>
 <line x1="20" y1="54" x2="38" y2="54" stroke="#338ced" stroke-width="3" stroke-linecap="round"/><text x="46" y="58" font-size="13" fill="#9c9c9c">odwiedziny profilu</text>
 <line x1="172" y1="54" x2="190" y2="54" stroke="#e76624" stroke-width="3" stroke-linecap="round"/><text x="198" y="58" font-size="13" fill="#9c9c9c">otwarcia aplikacji</text>
-<text x="740" y="58" font-size="12" text-anchor="end" fill="#9c9c9c">stan: 16.12.2026, 23:14</text>
+<text x="740" y="58" font-size="12" text-anchor="end" fill="#9c9c9c">stan: 17.12.2026, 17:40</text>
 <line x1="58" y1="336.0" x2="640" y2="336.0" stroke="#303030"/><text x="48" y="340.0" font-size="12" text-anchor="end" fill="#9c9c9c">0</text>
 <line x1="58" y1="252.0" x2="640" y2="252.0" stroke="#303030"/><text x="48" y="256.0" font-size="12" text-anchor="end" fill="#9c9c9c">50</text>
 <line x1="58" y1="168.0" x2="640" y2="168.0" stroke="#303030"/><text x="48" y="172.0" font-size="12" text-anchor="end" fill="#9c9c9c">100</text>
 <line x1="58" y1="84.0" x2="640" y2="84.0" stroke="#303030"/><text x="48" y="88.0" font-size="12" text-anchor="end" fill="#9c9c9c">150</text>
 <text x="58.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 02:29</text>
-<text x="203.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 07:40</text>
-<text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 12:51</text>
-<text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 18:02</text>
-<text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 23:14</text>
-<polyline points="58.0,188.2 394.6,173.0 640.0,166.3" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="166.3" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/><text x="654" y="171.3" font-size="15" font-weight="600" fill="#efefef">101</text>
-<polyline points="58.0,252.0 394.6,252.0 640.0,252.0" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="252.0" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/><text x="654" y="257.0" font-size="15" font-weight="600" fill="#efefef">50</text>
+<text x="203.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 12:16</text>
+<text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">16.12 22:04</text>
+<text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">17.12 07:52</text>
+<text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">17.12 17:40</text>
+<polyline points="58.0,188.2 236.2,173.0 366.2,166.3 640.0,132.7" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="132.7" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/><text x="654" y="137.7" font-size="15" font-weight="600" fill="#efefef">121</text>
+<polyline points="58.0,252.0 236.2,252.0 366.2,252.0 640.0,250.3" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="250.3" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/><text x="654" y="255.3" font-size="15" font-weight="600" fill="#efefef">51</text>
 </svg>
