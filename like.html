@@ -15,20 +15,37 @@
 <body>
 <div>
   <div class="t">👍</div>
-  <p>Dzięki za polubienie! Wracam na profil…</p>
-  <p><a href="https://github.com/AmatorCode">Kliknij, jeśli nic się nie dzieje</a></p>
+  <p>Dzięki za polubienie! Wracam…</p>
+  <p><a id="powrot" href="https://github.com/AmatorCode">Kliknij, jeśli nic się nie dzieje</a></p>
 </div>
 <script>
   // Dolicza polubienie (licznik kounter zlicza każde pobranie odznaki bez "silent")
-  // i od razu wraca na profil GitHub.
-  var PROFIL = "https://github.com/AmatorCode";
-  var LICZNIK = "https://kounter.kerolloz.dev/badge/amatorcode-profile-likes?style=for-the-badge&label=x&t=" + Date.now();
-  var wroc = function(){ location.replace(PROFIL); };
-  var img = new Image();
-  img.onload = img.onerror = wroc;
-  img.src = LICZNIK;
+  // i od razu wraca tam, skąd kliknięto.
+  //   like.html                    – polubienie profilu
+  //   like.html?p=KalkuGraf        – polubienie projektu, powrót do jego README
+  //   like.html?p=KalkuGraf&z=profil – to samo, powrót do tabeli na profilu
+  // Nowy projekt: dopisz nazwę repozytorium do listy PROJEKTY.
+  var PROJEKTY = ["KalkuGraf", "FlatClown-App", "AudytorBezpieczenstwa", "MyGlobe"];
+  var parametry = new URLSearchParams(location.search);
+  var projekt = parametry.get("p");
+  var znany = PROJEKTY.indexOf(projekt) !== -1;
+  var POWROT = "https://github.com/AmatorCode";
+  var KLUCZ = "amatorcode-profile-likes";
+  if (znany) {
+    KLUCZ = "amatorcode-" + projekt.toLowerCase() + "-likes";
+    POWROT += parametry.get("z") === "profil" ? "#projekty" : "/" + projekt + "#readme";
+  }
+  document.getElementById("powrot").href = POWROT;
+  var LICZNIK = "https://kounter.kerolloz.dev/badge/" + KLUCZ + "?style=for-the-badge&label=x&t=" + Date.now();
+  var wroc = function(){ location.replace(POWROT); };
+  if (projekt && !znany) {
+    wroc(); // nieznany projekt: niczego nie doliczaj
+  } else {
+    var img = new Image();
+    img.onload = img.onerror = wroc;
+    img.src = LICZNIK;
+  }
   setTimeout(wroc, 2500); // zabezpieczenie, gdyby licznik nie odpowiadał
 </script>
-<noscript><img src="https://kounter.kerolloz.dev/badge/amatorcode-profile-likes?style=for-the-badge&label=x" alt=""></noscript>
 </body>
 </html>
