@@ -25,7 +25,7 @@
   //   like.html?p=KalkuGraf        – polubienie projektu, powrót do jego README
   //   like.html?p=KalkuGraf&z=profil – to samo, powrót do tabeli na profilu
   // Nowy projekt: dopisz nazwę repozytorium do listy PROJEKTY.
-  var PROJEKTY = ["KalkuGraf", "FlatClown-App", "AudytorBezpieczenstwa", "MyGlobe"];
+  var PROJEKTY = ["KalkuGraf", "FlatClown-App", "MyGlobe"];
   var parametry = new URLSearchParams(location.search);
   var projekt = parametry.get("p");
   var znany = PROJEKTY.indexOf(projekt) !== -1;
