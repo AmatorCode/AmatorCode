@@ -5,7 +5,7 @@
 
 <sub>👍 Podoba Ci się? Kliknij łapkę.</sub>
 
-Tworzę darmowe aplikacje bez reklam – na Androida, iPhone'a, iPada, Chromebooka i przeglądarkę.
+Tworzę aplikacje bez reklam – na Androida, iPhone'a, iPada, Chromebooka i przeglądarkę.
 Możesz mnie wesprzeć wpłacając dowolną kwotę na paypal. 
 Link niżej w zakładce WESPRZYJ :)
 
