@@ -4,16 +4,16 @@
 <text x="20" y="32" font-size="17" font-weight="600" fill="#191919">Odwiedziny i otwarcia aplikacji</text>
 <line x1="20" y1="54" x2="38" y2="54" stroke="#257de0" stroke-width="3" stroke-linecap="round"/><text x="46" y="58" font-size="13" fill="#666666">odwiedziny profilu</text>
 <line x1="172" y1="54" x2="190" y2="54" stroke="#f47230" stroke-width="3" stroke-linecap="round"/><text x="198" y="58" font-size="13" fill="#666666">otwarcia aplikacji</text>
-<text x="740" y="58" font-size="12" text-anchor="end" fill="#666666">stan: 19.12.2026, 01:39</text>
+<text x="740" y="58" font-size="12" text-anchor="end" fill="#666666">stan: 20.12.2026, 02:10</text>
 <line x1="58" y1="336.0" x2="640" y2="336.0" stroke="#e7e7e7"/><text x="48" y="340.0" font-size="12" text-anchor="end" fill="#666666">0</text>
 <line x1="58" y1="252.0" x2="640" y2="252.0" stroke="#e7e7e7"/><text x="48" y="256.0" font-size="12" text-anchor="end" fill="#666666">50</text>
 <line x1="58" y1="168.0" x2="640" y2="168.0" stroke="#e7e7e7"/><text x="48" y="172.0" font-size="12" text-anchor="end" fill="#666666">100</text>
 <line x1="58" y1="84.0" x2="640" y2="84.0" stroke="#e7e7e7"/><text x="48" y="88.0" font-size="12" text-anchor="end" fill="#666666">150</text>
 <text x="58.0" y="362" font-size="12" text-anchor="middle" fill="#666666">16.12 02:29</text>
-<text x="203.5" y="362" font-size="12" text-anchor="middle" fill="#666666">16.12 20:16</text>
-<text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#666666">17.12 14:04</text>
-<text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#666666">18.12 07:51</text>
-<text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#666666">19.12 01:39</text>
-<polyline points="58.0,188.2 156.1,173.0 227.7,166.3 378.4,132.7 606.9,132.7 640.0,131.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="131.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="654" y="136.0" font-size="15" font-weight="600" fill="#191919">122</text>
-<polyline points="58.0,252.0 156.1,252.0 227.7,252.0 378.4,250.3 606.9,250.3 640.0,250.3" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="250.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/><text x="654" y="255.3" font-size="15" font-weight="600" fill="#191919">51</text>
+<text x="203.5" y="362" font-size="12" text-anchor="middle" fill="#666666">17.12 02:24</text>
+<text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#666666">18.12 02:19</text>
+<text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#666666">19.12 02:14</text>
+<text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#666666">20.12 02:10</text>
+<polyline points="58.0,188.2 131.0,173.0 184.2,166.3 296.3,132.7 466.2,132.7 490.9,131.0 640.0,131.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="131.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="654" y="136.0" font-size="15" font-weight="600" fill="#191919">122</text>
+<polyline points="58.0,252.0 131.0,252.0 184.2,252.0 296.3,250.3 466.2,250.3 490.9,250.3 640.0,250.3" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="250.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/><text x="654" y="255.3" font-size="15" font-weight="600" fill="#191919">51</text>
 </svg>
