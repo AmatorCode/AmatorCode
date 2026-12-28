@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-<title>Odwiedziny profilu: 126, otwarcia aplikacji: 53</title>
+<title>Odwiedziny profilu: 126, otwarcia aplikacji: 55</title>
 <rect width="760" height="380" rx="8" fill="#191919"/>
 <text x="20" y="32" font-size="17" font-weight="600" fill="#efefef">Odwiedziny i otwarcia aplikacji</text>
 <line x1="20" y1="54" x2="38" y2="54" stroke="#338ced" stroke-width="3" stroke-linecap="round"/><text x="46" y="58" font-size="13" fill="#9c9c9c">odwiedziny profilu</text>
 <line x1="172" y1="54" x2="190" y2="54" stroke="#e76624" stroke-width="3" stroke-linecap="round"/><text x="198" y="58" font-size="13" fill="#9c9c9c">otwarcia aplikacji</text>
-<text x="740" y="58" font-size="12" text-anchor="end" fill="#9c9c9c">stan: 28.12.2026, 10:55</text>
+<text x="740" y="58" font-size="12" text-anchor="end" fill="#9c9c9c">stan: 28.12.2026, 21:52</text>
 <line x1="58" y1="336.0" x2="640" y2="336.0" stroke="#303030"/><text x="48" y="340.0" font-size="12" text-anchor="end" fill="#9c9c9c">0</text>
 <line x1="58" y1="252.0" x2="640" y2="252.0" stroke="#303030"/><text x="48" y="256.0" font-size="12" text-anchor="end" fill="#9c9c9c">50</text>
 <line x1="58" y1="168.0" x2="640" y2="168.0" stroke="#303030"/><text x="48" y="172.0" font-size="12" text-anchor="end" fill="#9c9c9c">100</text>
@@ -14,6 +14,6 @@
 <text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">22.12</text>
 <text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">25.12</text>
 <text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">28.12</text>
-<polyline points="58.0,188.2 81.6,173.0 98.7,166.3 134.9,132.7 189.8,132.7 197.7,131.0 245.9,131.0 295.2,131.0 343.1,131.0 373.1,127.7 383.5,124.3 431.6,124.3 482.0,124.3 531.0,124.3 587.8,124.3 640.0,124.3" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="124.3" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/><text x="654" y="129.3" font-size="15" font-weight="600" fill="#efefef">126</text>
-<polyline points="58.0,252.0 81.6,252.0 98.7,252.0 134.9,250.3 189.8,250.3 197.7,250.3 245.9,250.3 295.2,250.3 343.1,250.3 373.1,250.3 383.5,250.3 431.6,250.3 482.0,247.0 531.0,247.0 587.8,247.0 640.0,247.0" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="247.0" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/><text x="654" y="252.0" font-size="15" font-weight="600" fill="#efefef">53</text>
+<polyline points="58.0,188.2 80.7,173.0 97.3,166.3 132.2,132.7 185.1,132.7 192.7,131.0 239.2,131.0 286.7,131.0 333.0,131.0 361.9,127.7 371.9,124.3 418.3,124.3 466.8,124.3 514.2,124.3 569.0,124.3 619.3,124.3 640.0,124.3" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="124.3" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/><text x="654" y="129.3" font-size="15" font-weight="600" fill="#efefef">126</text>
+<polyline points="58.0,252.0 80.7,252.0 97.3,252.0 132.2,250.3 185.1,250.3 192.7,250.3 239.2,250.3 286.7,250.3 333.0,250.3 361.9,250.3 371.9,250.3 418.3,250.3 466.8,247.0 514.2,247.0 569.0,247.0 619.3,247.0 640.0,243.6" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="243.6" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/><text x="654" y="248.6" font-size="15" font-weight="600" fill="#efefef">55</text>
 </svg>
