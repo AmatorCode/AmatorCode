@@ -4,16 +4,16 @@
 <text x="20" y="32" font-size="17" font-weight="600" fill="#191919">Odwiedziny i otwarcia aplikacji</text>
 <line x1="20" y1="54" x2="38" y2="54" stroke="#257de0" stroke-width="3" stroke-linecap="round"/><text x="46" y="58" font-size="13" fill="#666666">odwiedziny profilu</text>
 <line x1="172" y1="54" x2="190" y2="54" stroke="#f47230" stroke-width="3" stroke-linecap="round"/><text x="198" y="58" font-size="13" fill="#666666">otwarcia aplikacji</text>
-<text x="740" y="58" font-size="12" text-anchor="end" fill="#666666">stan: 31.12.2026, 07:42</text>
+<text x="740" y="58" font-size="12" text-anchor="end" fill="#666666">stan: 01.01.2027, 12:20</text>
 <line x1="58" y1="336.0" x2="640" y2="336.0" stroke="#e7e7e7"/><text x="48" y="340.0" font-size="12" text-anchor="end" fill="#666666">0</text>
 <line x1="58" y1="252.0" x2="640" y2="252.0" stroke="#e7e7e7"/><text x="48" y="256.0" font-size="12" text-anchor="end" fill="#666666">50</text>
 <line x1="58" y1="168.0" x2="640" y2="168.0" stroke="#e7e7e7"/><text x="48" y="172.0" font-size="12" text-anchor="end" fill="#666666">100</text>
 <line x1="58" y1="84.0" x2="640" y2="84.0" stroke="#e7e7e7"/><text x="48" y="88.0" font-size="12" text-anchor="end" fill="#666666">150</text>
 <text x="58.0" y="362" font-size="12" text-anchor="middle" fill="#666666">16.12</text>
-<text x="203.5" y="362" font-size="12" text-anchor="middle" fill="#666666">19.12</text>
-<text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#666666">23.12</text>
-<text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#666666">27.12</text>
-<text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#666666">31.12</text>
-<polyline points="58.0,188.2 77.1,173.0 91.1,166.3 120.4,132.7 165.0,132.7 171.4,131.0 210.5,131.0 250.5,131.0 289.4,131.0 313.8,127.7 322.2,124.3 361.2,124.3 402.1,124.3 441.9,124.3 488.1,124.3 530.4,124.3 547.8,124.3 573.1,124.3 627.5,122.6 640.0,122.6" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="122.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="654" y="127.6" font-size="15" font-weight="600" fill="#191919">127</text>
-<polyline points="58.0,252.0 77.1,252.0 91.1,252.0 120.4,250.3 165.0,250.3 171.4,250.3 210.5,250.3 250.5,250.3 289.4,250.3 313.8,250.3 322.2,250.3 361.2,250.3 402.1,247.0 441.9,247.0 488.1,247.0 530.4,247.0 547.8,243.6 573.1,236.9 627.5,235.2 640.0,233.5" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="233.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/><text x="654" y="238.5" font-size="15" font-weight="600" fill="#191919">61</text>
+<text x="203.5" y="362" font-size="12" text-anchor="middle" fill="#666666">20.12</text>
+<text x="349.0" y="362" font-size="12" text-anchor="middle" fill="#666666">24.12</text>
+<text x="494.5" y="362" font-size="12" text-anchor="middle" fill="#666666">28.12</text>
+<text x="640.0" y="362" font-size="12" text-anchor="middle" fill="#666666">01.01</text>
+<polyline points="58.0,188.2 75.7,173.0 88.7,166.3 115.9,132.7 157.2,132.7 163.2,131.0 199.4,131.0 236.5,131.0 272.6,131.0 295.2,127.7 303.0,124.3 339.2,124.3 377.1,124.3 414.0,124.3 456.8,124.3 496.0,124.3 512.2,124.3 535.7,124.3 586.1,122.6 597.7,122.6 640.0,122.6" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="122.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="654" y="127.6" font-size="15" font-weight="600" fill="#191919">127</text>
+<polyline points="58.0,252.0 75.7,252.0 88.7,252.0 115.9,250.3 157.2,250.3 163.2,250.3 199.4,250.3 236.5,250.3 272.6,250.3 295.2,250.3 303.0,250.3 339.2,250.3 377.1,247.0 414.0,247.0 456.8,247.0 496.0,247.0 512.2,243.6 535.7,236.9 586.1,235.2 597.7,233.5 640.0,233.5" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640.0" cy="233.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/><text x="654" y="238.5" font-size="15" font-weight="600" fill="#191919">61</text>
 </svg>
